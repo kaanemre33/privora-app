@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For premium smooth animations and modal bottom-sheet transitions"
+  "clsx": "For conditional class name merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+  "lucide-react": "For crisp UI icons"
+
+images:
+  - path: "artifacts/creator-platform/public/images/avatar.png"
+    description: "Beautiful stylized portrait of a female creator with slight pink and purple neon rim lighting, dark background, premium cinematic quality, highly detailed"
+    aspect_ratio: "1:1"
+  - path: "artifacts/creator-platform/public/images/banner.png"
+    description: "Abstract premium dark background with elegant hot pink and deep purple glowing neon waves, sleek luxury aesthetic"
+    aspect_ratio: "16:9"
+
+notes:
+  - Data is persisted entirely in localStorage simulating a backend
+  - Mobile-first max-width constrained layout for an app-like experience
+  - Simulated payment delay (1.5s) on unlock action

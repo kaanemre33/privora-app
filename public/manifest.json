@@ -1,0 +1,18 @@
+{
+  "name": "Privora",
+  "short_name": "Privora",
+  "description": "Özel içeriklerin yeni adresi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040009",
+  "theme_color": "#040009",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

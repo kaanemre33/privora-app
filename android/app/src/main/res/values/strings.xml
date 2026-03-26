@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Privora</string>
+    <string name="title_activity_main">Privora</string>
+    <string name="package_name">com.privora.app</string>
+    <string name="custom_url_scheme">com.privora.app</string>
+
+    <!--
+        Google Sign-In server_client_id:
+        Replace the placeholder below with your Web OAuth 2.0 Client ID
+        from Google Cloud Console (APIs & Services > Credentials).
+        This is the "Web application" client ID, NOT the Android client ID.
+
+        Steps:
+          1. Go to https://console.cloud.google.com/
+          2. APIs & Services > Credentials > Create Credentials > OAuth 2.0 Client ID
+          3. Choose "Web application" -> copy the Client ID
+          4. Paste it below (replaces YOUR_WEB_CLIENT_ID.apps.googleusercontent.com)
+    -->
+    <string name="server_client_id">YOUR_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+</resources>
